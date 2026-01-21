@@ -1,0 +1,23 @@
+{
+  "chapters":[
+    {
+      "id":1,
+      "title":"Introduction & Rational Pharmacotherapeutics",
+      "color":"#e3f2fd",
+      "topics":[
+        "Definition of Pharmacotherapeutics: Pharmacotherapeutics deals with drug application for prevention, diagnosis, and treatment of diseases.",
+        "Scope: Rational drug selection, dosage, route, monitoring, patient counseling.",
+        "Objectives: Cure disease, relieve symptoms, prevent complications, improve quality of life."
+      ]
+    },
+    {
+      "id":2,
+      "title":"Cardiovascular System",
+      "color":"#fce4ec",
+      "topics":[
+        "Hypertension: Sustained elevated blood pressure.",
+        "Treatment: Diuretics, ACE inhibitors, ARBs, beta blockers, calcium channel blockers."
+      ]
+    }
+  ]
+}
